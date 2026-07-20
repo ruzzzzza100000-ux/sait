@@ -1,0 +1,456 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#071426;
+    color:#fff;
+}
+
+
+/* ===== HERO ===== */
+
+.hero{
+
+    background:
+    linear-gradient(135deg,#0066ff,#00c853);
+
+    text-align:center;
+    padding:50px 20px;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+    font-weight:900;
+
+}
+
+
+.hero h1{
+
+    font-size:48px;
+    margin:15px 0;
+
+}
+
+
+.hero p{
+
+    font-size:22px;
+
+}
+
+
+.timer{
+
+    margin:25px auto;
+    background:rgba(0,0,0,.25);
+
+    padding:15px 25px;
+
+    border-radius:20px;
+
+    display:inline-block;
+
+    font-size:22px;
+
+}
+
+
+
+/* ===== CONTAINER ===== */
+
+
+main{
+
+    max-width:1400px;
+    margin:auto;
+    padding:25px;
+
+}
+
+
+.card{
+
+    background:#101d33;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.25);
+
+}
+
+
+.card h2{
+
+    margin-top:0;
+
+    font-size:28px;
+
+}
+
+
+
+
+/* ===== RACE ===== */
+
+
+.race-item{
+
+    margin:20px 0;
+
+}
+
+
+.car{
+
+    font-size:40px;
+
+    display:inline-block;
+
+    transition:1s;
+
+}
+
+
+
+.track{
+
+    height:50px;
+
+    background:#1c304d;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin-top:10px;
+
+}
+
+
+.progress{
+
+    height:100%;
+
+    background:
+    linear-gradient(
+    90deg,
+    #00c853,
+    #00e5ff
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    padding-left:20px;
+
+    font-weight:bold;
+
+    transition:1s;
+
+}
+
+
+
+/* ===== TABLE ===== */
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+th{
+
+    background:#0066ff;
+
+    padding:15px;
+
+}
+
+
+td{
+
+    padding:15px;
+
+    border-bottom:
+    1px solid #243954;
+
+    text-align:center;
+
+}
+
+
+
+
+
+tr:nth-child(2){
+
+    background:#ffd700;
+    color:#000;
+
+}
+
+
+tr:nth-child(3){
+
+    background:#c0c0c0;
+    color:#000;
+
+}
+
+
+tr:nth-child(4){
+
+    background:#cd7f32;
+
+}
+
+
+
+/* ===== ADMIN ===== */
+
+
+.admin{
+
+    border:
+    2px solid #00c853;
+
+}
+
+
+
+input,
+select{
+
+    width:100%;
+
+    max-width:400px;
+
+    padding:14px;
+
+    margin:8px 0;
+
+    border-radius:12px;
+
+    border:none;
+
+    font-size:16px;
+
+}
+
+
+
+
+button{
+
+    background:#00c853;
+
+    color:#fff;
+
+    border:none;
+
+    padding:15px 25px;
+
+    margin:5px;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* ===== CHECKS ===== */
+
+
+#checks{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:12px;
+
+    margin:20px 0;
+
+}
+
+
+
+.check{
+
+    background:#172943;
+
+    padding:15px;
+
+    border-radius:15px;
+
+}
+
+
+
+.check input{
+
+    width:auto;
+
+}
+
+
+
+
+
+/* ===== RANK CARDS ===== */
+
+
+.rank-card{
+
+    background:#172943;
+
+    padding:20px;
+
+    margin:10px 0;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.rank-name{
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+
+.points{
+
+    font-size:26px;
+
+    color:#00e676;
+
+}
+
+
+
+/* ===== HISTORY ===== */
+
+
+#history tr{
+
+    background:transparent!important;
+
+    color:white!important;
+
+}
+
+
+
+
+
+/* ===== FINAL ===== */
+
+
+.final{
+
+    text-align:center;
+
+}
+
+
+.final h2{
+
+    font-size:40px;
+
+}
+
+
+
+.winner{
+
+    font-size:35px;
+
+    color:#ffd700;
+
+    font-weight:bold;
+
+}
+
+
+
+/* ===== MOBILE ===== */
+
+
+@media(max-width:700px){
+
+
+.hero h1{
+
+    font-size:34px;
+
+}
+
+
+.card{
+
+    padding:20px;
+
+}
+
+
+table{
+
+    font-size:13px;
+
+}
+
+
+.car{
+
+    font-size:30px;
+
+}
+
+
+
+}

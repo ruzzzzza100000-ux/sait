@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🏁 Гонка результатов 2ГИС</title>
+
+<link rel="stylesheet" href="./style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="hero">
+
+<div class="logo">
+🏁 2ГИС RACE
+</div>
+
+
+<h1>
+Гонка результатов
+</h1>
+
+<p>
+20 июля — 31 июля
+</p>
+
+
+<div class="timer">
+
+До окончания:
+
+<span id="timer">
+00 дней 00:00:00
+</span>
+
+</div>
+
+
+</header>
+
+
+
+
+
+<main>
+
+
+
+<section class="card">
+
+
+<h2>
+🏎️ Групповой зачёт
+</h2>
+
+
+<div id="raceTrack">
+
+</div>
+
+
+
+<div id="groupRanking">
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="card">
+
+
+<h2>
+🥇 Личный зачёт МПП
+</h2>
+
+
+<div id="personalRanking">
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="card">
+
+
+<h2>
+📊 Динамика гонки
+</h2>
+
+
+<canvas id="chart">
+
+</canvas>
+
+
+</section>
+
+
+
+
+
+<section class="card">
+
+
+<h2>
+🔥 Лидеры дня
+</h2>
+
+
+<div id="dailyLeaders">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="card admin">
+
+
+<h2>
+🔐 Админ-панель
+</h2>
+
+
+
+<div id="loginBlock">
+
+
+<input 
+type="password"
+id="adminPassword"
+placeholder="Пароль">
+
+
+<button onclick="login()">
+
+Войти
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div id="adminPanel" style="display:none">
+
+
+
+<select id="contestType"
+onchange="changeType()">
+
+
+
+<option value="group">
+
+🏆 Групповой зачёт
+
+</option>
+
+
+<option value="personal">
+
+🥇 Индивидуальный МПП
+
+</option>
+
+
+</select>
+
+
+
+
+
+<select id="date">
+
+
+<option>
+20 июля
+</option>
+
+<option>
+21 июля
+</option>
+
+<option>
+22 июля
+</option>
+
+<option>
+23 июля
+</option>
+
+<option>
+24 июля
+</option>
+
+<option>
+25 июля
+</option>
+
+<option>
+26 июля
+</option>
+
+<option>
+27 июля
+</option>
+
+<option>
+28 июля
+</option>
+
+<option>
+29 июля
+</option>
+
+<option>
+30 июля
+</option>
+
+<option>
+31 июля
+</option>
+
+
+</select>
+
+
+
+
+
+<select id="person">
+
+</select>
+
+
+
+
+
+<div id="checks">
+
+</div>
+
+
+
+
+<div class="buttons">
+
+
+<button onclick="addResult()">
+
+🚀 Начислить
+
+</button>
+
+
+
+<button onclick="undo()">
+
+↩ Отменить
+
+</button>
+
+
+<button onclick="clearAll()">
+
+🗑 Очистить
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="card">
+
+
+<h2>
+📜 История начислений
+</h2>
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>
+Дата
+</th>
+
+
+<th>
+Зачёт
+</th>
+
+
+<th>
+Участник
+</th>
+
+
+<th>
+Баллы
+</th>
+
+
+</tr>
+
+</thead>
+
+
+<tbody id="history">
+
+</tbody>
+
+
+</table>
+
+
+</section>
+
+
+
+
+
+
+<section class="card final">
+
+
+<h2>
+🎉 Финал конкурса
+</h2>
+
+
+<div id="finalResult">
+
+Итоги появятся 31 июля
+
+</div>
+
+
+</section>
+
+
+
+</main>
+
+
+
+
+
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+
+</body>
+
+</html>
